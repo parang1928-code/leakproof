@@ -1,0 +1,12 @@
+{
+  "name": "leakproof",
+  "version": "0.1.0",
+  "description": "Find the secrets your AI-built app ships to the browser and prove your Supabase RLS actually works.",
+  "type": "module",
+  "bin": { "leakproof": "bin/leakproof.js" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/run.js" },
+  "keywords": ["supabase", "rls", "security", "lovable", "bolt", "vibe-coding", "secrets", "scanner"],
+  "license": "MIT"
+}
